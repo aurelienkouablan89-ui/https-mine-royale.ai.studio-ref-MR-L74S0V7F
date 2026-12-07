@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mine Royale</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1a1a1a;
+      --accent: #2563eb;
+      --accent-text: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121212;
+        --text: #f1f1f1;
+        --accent: #3b82f6;
+        --accent-text: #ffffff;
+      }
+    }
+    html, body { height: 100%; margin: 0; }
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      text-align: center;
+      padding: 16px;
+      box-sizing: border-box;
+    }
+    h1 { margin: 0; font-size: 2rem; }
+    a.btn {
+      display: inline-block;
+      padding: 14px 32px;
+      background: var(--accent);
+      color: var(--accent-text);
+      text-decoration: none;
+      font-size: 1.1rem;
+      font-weight: 600;
+      border-radius: 10px;
+    }
+    a.btn:hover { opacity: 0.9; }
+  </style>
+</head>
+<body>
+  <h1>Mine Royale</h1>
+  <a class="btn" href="https://mine-royale.ai.studio/?ref=MR-L74S0V7F" target="_blank" rel="noopener noreferrer">Jouer maintenant</a>
+</body>
+</html>
